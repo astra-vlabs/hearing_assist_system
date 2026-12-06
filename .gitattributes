@@ -1,0 +1,19 @@
+# Normalise text to LF in the repository; pin endings that matter per platform.
+* text=auto
+
+# Windows batch files break with LF endings (labels/goto misbehave).
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Unix scripts must keep LF so the shebang works on macOS/Linux.
+*.sh  text eol=lf
+*.py  text eol=lf
+
+# Binary
+*.joblib binary
+*.pdf    binary
+*.png    binary
+*.jpg    binary
+*.ico    binary
+*.mp3    binary
+*.wav    binary

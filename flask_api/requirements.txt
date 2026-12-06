@@ -1,0 +1,9 @@
+# Tested on Python 3.11-3.13 (Windows). Installed automatically by start.bat.
+Flask==3.0.0
+Werkzeug==3.0.1
+flask-socketio==5.6.1
+flask-cors==4.0.0
+python-engineio==4.13.1
+python-socketio==5.16.1
+eventlet==0.41.0
+gunicorn==25.3.0

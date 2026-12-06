@@ -1,0 +1,66 @@
+# ---------------------------------------------------------------------------
+# SoundBridge AI - root .gitignore
+# (flutter_app/.gitignore and flutter_app/android/.gitignore add Flutter rules)
+# ---------------------------------------------------------------------------
+
+# --- Secrets and signing (never commit) ------------------------------------
+# Local AI-assistant guidance files are private
+CLAUDE.md
+**/CLAUDE.md
+.claude/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+key.properties
+**/android/key.properties
+**/android/local.properties
+
+# --- Large downloads: fetched by setup.py / start.bat ----------------------
+vosk-model-*/
+vosk-model-*.zip
+
+# --- Build artifacts and backups --------------------------------------------
+*.apk
+*.aab
+*.ipa
+*.zip
+
+# --- Python ------------------------------------------------------------------
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- Runtime data and logs -----------------------------------------------------
+.soundbridge/
+*.log
+flask_api/data/
+*.db
+*.sqlite3
+
+# --- Training audio (third-party clips; see python_listener/sounds/README.md) --
+python_listener/sounds/**/*.mp3
+python_listener/sounds/**/*.wav
+python_listener/sounds/**/*.ogg
+python_listener/sounds/**/*.flac
+
+# --- Flutter / Dart -----------------------------------------------------------
+flutter_app/build/
+flutter_app/.dart_tool/
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+
+# --- Editors / OS ---------------------------------------------------------------
+.idea/
+.vscode/
+*.iml
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
